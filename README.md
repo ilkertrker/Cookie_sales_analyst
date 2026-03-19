@@ -68,8 +68,8 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, Google Colab
 ## About
 
 I am Ilker, a business and data analyst based in Istanbul. I work with
-businesses to collect, structure, and interpret their data — and translate
+businesses to collect, structure, and interpret their data  and translate
 it into decisions they can actually act on.
 
-[LinkedIn](https://linkedin.com/in/your-handle) |
-[Medium](https://medium.com/@your-handle)
+[LinkedIn](https://www.linkedin.com/in/ilker-t%C3%BCrker/) |
+[Medium](https://medium.com/@ilker.turker)
